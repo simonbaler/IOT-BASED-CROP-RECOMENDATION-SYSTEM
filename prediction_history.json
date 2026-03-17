@@ -1,0 +1,1275 @@
+[
+  {
+    "timestamp": "2026-03-16T23:58:07.461048",
+    "input_data": {
+      "N": 50.0,
+      "P": 50.0,
+      "K": 50.0,
+      "temperature": 25.0,
+      "humidity": 60.0,
+      "ph": 7.0,
+      "rainfall": 100.0,
+      "soil_moisture": 50.0,
+      "soil_type": 1,
+      "sunlight_exposure": 8.0,
+      "wind_speed": 10.0,
+      "co2_concentration": 400.0,
+      "organic_matter": 2.0,
+      "irrigation_frequency": 1,
+      "crop_density": 10.0,
+      "pest_pressure": 20.0,
+      "fertilizer_usage": 100.0,
+      "growth_stage": 1,
+      "urban_area_proximity": 10.0,
+      "water_source_type": 1,
+      "frost_risk": 10.0,
+      "water_usage_efficiency": 80.0
+    },
+    "prediction": "jute",
+    "confidence": 0.2,
+    "top_crops": [
+      [
+        "papaya",
+        0.2
+      ],
+      [
+        "pomegranate",
+        0.2
+      ],
+      [
+        "mango",
+        0.2
+      ]
+    ],
+    "all_probabilities": {
+      "apple": 0.0,
+      "banana": 0.0,
+      "blackgram": 0.0,
+      "chickpea": 0.0,
+      "coconut": 0.0,
+      "coffee": 0.0,
+      "cotton": 0.0,
+      "grapes": 0.0,
+      "jute": 0.2,
+      "kidneybeans": 0.0,
+      "lentil": 0.0,
+      "maize": 0.0,
+      "mango": 0.2,
+      "mothbeans": 0.0,
+      "mungbean": 0.2,
+      "muskmelon": 0.0,
+      "orange": 0.0,
+      "papaya": 0.2,
+      "pigeonpeas": 0.0,
+      "pomegranate": 0.2,
+      "rice": 0.0,
+      "watermelon": 0.0
+    }
+  },
+  {
+    "timestamp": "2026-03-16T23:59:09.841341",
+    "input_data": {
+      "N": 50.0,
+      "P": 50.0,
+      "K": 50.0,
+      "temperature": 23.4,
+      "humidity": 75,
+      "ph": 7.0,
+      "rainfall": 0.0,
+      "soil_moisture": 50,
+      "soil_type": 1,
+      "sunlight_exposure": 8.0,
+      "wind_speed": 10.0,
+      "co2_concentration": 400.0,
+      "organic_matter": 2.0,
+      "irrigation_frequency": 1,
+      "crop_density": 10.0,
+      "pest_pressure": 20.0,
+      "fertilizer_usage": 100.0,
+      "growth_stage": 1,
+      "urban_area_proximity": 10.0,
+      "water_source_type": 1,
+      "frost_risk": 10.0,
+      "water_usage_efficiency": 80.0
+    },
+    "prediction": "mungbean",
+    "confidence": 0.4,
+    "top_crops": [
+      [
+        "mungbean",
+        0.4
+      ],
+      [
+        "papaya",
+        0.2
+      ],
+      [
+        "jute",
+        0.2
+      ]
+    ],
+    "all_probabilities": {
+      "apple": 0.0,
+      "banana": 0.0,
+      "blackgram": 0.0,
+      "chickpea": 0.0,
+      "coconut": 0.0,
+      "coffee": 0.0,
+      "cotton": 0.0,
+      "grapes": 0.0,
+      "jute": 0.2,
+      "kidneybeans": 0.0,
+      "lentil": 0.0,
+      "maize": 0.0,
+      "mango": 0.0,
+      "mothbeans": 0.0,
+      "mungbean": 0.4,
+      "muskmelon": 0.0,
+      "orange": 0.0,
+      "papaya": 0.2,
+      "pigeonpeas": 0.0,
+      "pomegranate": 0.2,
+      "rice": 0.0,
+      "watermelon": 0.0
+    }
+  },
+  {
+    "timestamp": "2026-03-17T09:33:46.127060",
+    "input_data": {
+      "N": 50.0,
+      "P": 50.0,
+      "K": 50.0,
+      "temperature": 25.0,
+      "humidity": 60.0,
+      "ph": 7.0,
+      "rainfall": 100.0,
+      "soil_moisture": 50.0,
+      "soil_type": 1,
+      "sunlight_exposure": 8.0,
+      "wind_speed": 10.0,
+      "co2_concentration": 400.0,
+      "organic_matter": 2.0,
+      "irrigation_frequency": 1,
+      "crop_density": 10.0,
+      "pest_pressure": 20.0,
+      "fertilizer_usage": 100.0,
+      "growth_stage": 1,
+      "urban_area_proximity": 10.0,
+      "water_source_type": 1,
+      "frost_risk": 10.0,
+      "water_usage_efficiency": 80.0
+    },
+    "prediction": "jute",
+    "confidence": 0.2,
+    "top_crops": [
+      [
+        "papaya",
+        0.2
+      ],
+      [
+        "pomegranate",
+        0.2
+      ],
+      [
+        "mango",
+        0.2
+      ]
+    ],
+    "all_probabilities": {
+      "apple": 0.0,
+      "banana": 0.0,
+      "blackgram": 0.0,
+      "chickpea": 0.0,
+      "coconut": 0.0,
+      "coffee": 0.0,
+      "cotton": 0.0,
+      "grapes": 0.0,
+      "jute": 0.2,
+      "kidneybeans": 0.0,
+      "lentil": 0.0,
+      "maize": 0.0,
+      "mango": 0.2,
+      "mothbeans": 0.0,
+      "mungbean": 0.2,
+      "muskmelon": 0.0,
+      "orange": 0.0,
+      "papaya": 0.2,
+      "pigeonpeas": 0.0,
+      "pomegranate": 0.2,
+      "rice": 0.0,
+      "watermelon": 0.0
+    }
+  },
+  {
+    "timestamp": "2026-03-17T09:34:20.739853",
+    "input_data": {
+      "N": 50.0,
+      "P": 50.0,
+      "K": 50.0,
+      "temperature": 27.6,
+      "humidity": 60,
+      "ph": 7.0,
+      "rainfall": 0.0,
+      "soil_moisture": 50,
+      "soil_type": 1,
+      "sunlight_exposure": 8.0,
+      "wind_speed": 10.0,
+      "co2_concentration": 400.0,
+      "organic_matter": 2.0,
+      "irrigation_frequency": 1,
+      "crop_density": 10.0,
+      "pest_pressure": 20.0,
+      "fertilizer_usage": 100.0,
+      "growth_stage": 1,
+      "urban_area_proximity": 10.0,
+      "water_source_type": 1,
+      "frost_risk": 10.0,
+      "water_usage_efficiency": 80.0
+    },
+    "prediction": "jute",
+    "confidence": 0.2,
+    "top_crops": [
+      [
+        "papaya",
+        0.2
+      ],
+      [
+        "pomegranate",
+        0.2
+      ],
+      [
+        "mango",
+        0.2
+      ]
+    ],
+    "all_probabilities": {
+      "apple": 0.0,
+      "banana": 0.0,
+      "blackgram": 0.0,
+      "chickpea": 0.0,
+      "coconut": 0.0,
+      "coffee": 0.0,
+      "cotton": 0.0,
+      "grapes": 0.0,
+      "jute": 0.2,
+      "kidneybeans": 0.0,
+      "lentil": 0.0,
+      "maize": 0.0,
+      "mango": 0.2,
+      "mothbeans": 0.0,
+      "mungbean": 0.2,
+      "muskmelon": 0.0,
+      "orange": 0.0,
+      "papaya": 0.2,
+      "pigeonpeas": 0.0,
+      "pomegranate": 0.2,
+      "rice": 0.0,
+      "watermelon": 0.0
+    }
+  },
+  {
+    "timestamp": "2026-03-17T09:47:40.945506",
+    "input_data": {
+      "N": 50.0,
+      "P": 50.0,
+      "K": 50.0,
+      "temperature": 25.0,
+      "humidity": 60.0,
+      "ph": 7.0,
+      "rainfall": 100.0,
+      "soil_moisture": 50.0,
+      "soil_type": 1,
+      "sunlight_exposure": 8.0,
+      "wind_speed": 10.0,
+      "co2_concentration": 400.0,
+      "organic_matter": 2.0,
+      "irrigation_frequency": 1,
+      "crop_density": 10.0,
+      "pest_pressure": 20.0,
+      "fertilizer_usage": 100.0,
+      "growth_stage": 1,
+      "urban_area_proximity": 10.0,
+      "water_source_type": 1,
+      "frost_risk": 10.0,
+      "water_usage_efficiency": 80.0
+    },
+    "prediction": "jute",
+    "confidence": 0.2,
+    "top_crops": [
+      [
+        "papaya",
+        0.2
+      ],
+      [
+        "pomegranate",
+        0.2
+      ],
+      [
+        "mango",
+        0.2
+      ]
+    ],
+    "all_probabilities": {
+      "apple": 0.0,
+      "banana": 0.0,
+      "blackgram": 0.0,
+      "chickpea": 0.0,
+      "coconut": 0.0,
+      "coffee": 0.0,
+      "cotton": 0.0,
+      "grapes": 0.0,
+      "jute": 0.2,
+      "kidneybeans": 0.0,
+      "lentil": 0.0,
+      "maize": 0.0,
+      "mango": 0.2,
+      "mothbeans": 0.0,
+      "mungbean": 0.2,
+      "muskmelon": 0.0,
+      "orange": 0.0,
+      "papaya": 0.2,
+      "pigeonpeas": 0.0,
+      "pomegranate": 0.2,
+      "rice": 0.0,
+      "watermelon": 0.0
+    }
+  },
+  {
+    "timestamp": "2026-03-17T09:52:50.517726",
+    "input_data": {
+      "N": 50.0,
+      "P": 50.0,
+      "K": 50.0,
+      "temperature": 25.0,
+      "humidity": 60.0,
+      "ph": 7.0,
+      "rainfall": 100.0,
+      "soil_moisture": 50.0,
+      "soil_type": 1,
+      "sunlight_exposure": 8.0,
+      "wind_speed": 10.0,
+      "co2_concentration": 400.0,
+      "organic_matter": 2.0,
+      "irrigation_frequency": 1,
+      "crop_density": 10.0,
+      "pest_pressure": 20.0,
+      "fertilizer_usage": 100.0,
+      "growth_stage": 1,
+      "urban_area_proximity": 10.0,
+      "water_source_type": 1,
+      "frost_risk": 10.0,
+      "water_usage_efficiency": 80.0
+    },
+    "prediction": "jute",
+    "confidence": 0.2,
+    "top_crops": [
+      [
+        "papaya",
+        0.2
+      ],
+      [
+        "pomegranate",
+        0.2
+      ],
+      [
+        "mango",
+        0.2
+      ]
+    ],
+    "all_probabilities": {
+      "apple": 0.0,
+      "banana": 0.0,
+      "blackgram": 0.0,
+      "chickpea": 0.0,
+      "coconut": 0.0,
+      "coffee": 0.0,
+      "cotton": 0.0,
+      "grapes": 0.0,
+      "jute": 0.2,
+      "kidneybeans": 0.0,
+      "lentil": 0.0,
+      "maize": 0.0,
+      "mango": 0.2,
+      "mothbeans": 0.0,
+      "mungbean": 0.2,
+      "muskmelon": 0.0,
+      "orange": 0.0,
+      "papaya": 0.2,
+      "pigeonpeas": 0.0,
+      "pomegranate": 0.2,
+      "rice": 0.0,
+      "watermelon": 0.0
+    }
+  },
+  {
+    "timestamp": "2026-03-17T10:04:15.259621",
+    "input_data": {
+      "N": 50.0,
+      "P": 50.0,
+      "K": 50.0,
+      "temperature": 25.0,
+      "humidity": 60.0,
+      "ph": 7.0,
+      "rainfall": 100.0,
+      "soil_moisture": 50.0,
+      "soil_type": 1,
+      "sunlight_exposure": 8.0,
+      "wind_speed": 10.0,
+      "co2_concentration": 400.0,
+      "organic_matter": 2.0,
+      "irrigation_frequency": 1,
+      "crop_density": 10.0,
+      "pest_pressure": 20.0,
+      "fertilizer_usage": 100.0,
+      "growth_stage": 1,
+      "urban_area_proximity": 10.0,
+      "water_source_type": 1,
+      "frost_risk": 10.0,
+      "water_usage_efficiency": 80.0
+    },
+    "prediction": "jute",
+    "confidence": 0.2,
+    "top_crops": [
+      [
+        "papaya",
+        0.2
+      ],
+      [
+        "pomegranate",
+        0.2
+      ],
+      [
+        "mango",
+        0.2
+      ]
+    ],
+    "all_probabilities": {
+      "apple": 0.0,
+      "banana": 0.0,
+      "blackgram": 0.0,
+      "chickpea": 0.0,
+      "coconut": 0.0,
+      "coffee": 0.0,
+      "cotton": 0.0,
+      "grapes": 0.0,
+      "jute": 0.2,
+      "kidneybeans": 0.0,
+      "lentil": 0.0,
+      "maize": 0.0,
+      "mango": 0.2,
+      "mothbeans": 0.0,
+      "mungbean": 0.2,
+      "muskmelon": 0.0,
+      "orange": 0.0,
+      "papaya": 0.2,
+      "pigeonpeas": 0.0,
+      "pomegranate": 0.2,
+      "rice": 0.0,
+      "watermelon": 0.0
+    }
+  },
+  {
+    "timestamp": "2026-03-17T10:04:38.776412",
+    "input_data": {
+      "N": 50.0,
+      "P": 50.0,
+      "K": 50.0,
+      "temperature": 25.0,
+      "humidity": 60.0,
+      "ph": 7.0,
+      "rainfall": 100.0,
+      "soil_moisture": 50.0,
+      "soil_type": 1,
+      "sunlight_exposure": 8.0,
+      "wind_speed": 10.0,
+      "co2_concentration": 400.0,
+      "organic_matter": 2.0,
+      "irrigation_frequency": 1,
+      "crop_density": 10.0,
+      "pest_pressure": 20.0,
+      "fertilizer_usage": 100.0,
+      "growth_stage": 1,
+      "urban_area_proximity": 10.0,
+      "water_source_type": 1,
+      "frost_risk": 10.0,
+      "water_usage_efficiency": 80.0
+    },
+    "prediction": "jute",
+    "confidence": 0.2,
+    "top_crops": [
+      [
+        "papaya",
+        0.2
+      ],
+      [
+        "pomegranate",
+        0.2
+      ],
+      [
+        "mango",
+        0.2
+      ]
+    ],
+    "all_probabilities": {
+      "apple": 0.0,
+      "banana": 0.0,
+      "blackgram": 0.0,
+      "chickpea": 0.0,
+      "coconut": 0.0,
+      "coffee": 0.0,
+      "cotton": 0.0,
+      "grapes": 0.0,
+      "jute": 0.2,
+      "kidneybeans": 0.0,
+      "lentil": 0.0,
+      "maize": 0.0,
+      "mango": 0.2,
+      "mothbeans": 0.0,
+      "mungbean": 0.2,
+      "muskmelon": 0.0,
+      "orange": 0.0,
+      "papaya": 0.2,
+      "pigeonpeas": 0.0,
+      "pomegranate": 0.2,
+      "rice": 0.0,
+      "watermelon": 0.0
+    }
+  },
+  {
+    "timestamp": "2026-03-17T10:17:30.399690",
+    "input_data": {
+      "N": 50.0,
+      "P": 50.0,
+      "K": 50.0,
+      "temperature": 25.0,
+      "humidity": 60.0,
+      "ph": 7.0,
+      "rainfall": 100.0,
+      "soil_moisture": 50.0,
+      "soil_type": 1,
+      "sunlight_exposure": 8.0,
+      "wind_speed": 10.0,
+      "co2_concentration": 400.0,
+      "organic_matter": 2.0,
+      "irrigation_frequency": 1,
+      "crop_density": 10.0,
+      "pest_pressure": 20.0,
+      "fertilizer_usage": 100.0,
+      "growth_stage": 1,
+      "urban_area_proximity": 10.0,
+      "water_source_type": 1,
+      "frost_risk": 10.0,
+      "water_usage_efficiency": 80.0
+    },
+    "prediction": "jute",
+    "confidence": 0.2,
+    "top_crops": [
+      [
+        "papaya",
+        0.2
+      ],
+      [
+        "pomegranate",
+        0.2
+      ],
+      [
+        "mango",
+        0.2
+      ]
+    ],
+    "all_probabilities": {
+      "apple": 0.0,
+      "banana": 0.0,
+      "blackgram": 0.0,
+      "chickpea": 0.0,
+      "coconut": 0.0,
+      "coffee": 0.0,
+      "cotton": 0.0,
+      "grapes": 0.0,
+      "jute": 0.2,
+      "kidneybeans": 0.0,
+      "lentil": 0.0,
+      "maize": 0.0,
+      "mango": 0.2,
+      "mothbeans": 0.0,
+      "mungbean": 0.2,
+      "muskmelon": 0.0,
+      "orange": 0.0,
+      "papaya": 0.2,
+      "pigeonpeas": 0.0,
+      "pomegranate": 0.2,
+      "rice": 0.0,
+      "watermelon": 0.0
+    }
+  },
+  {
+    "timestamp": "2026-03-17T10:27:05.307806",
+    "input_data": {
+      "N": 50.0,
+      "P": 50.0,
+      "K": 50.0,
+      "temperature": 25.0,
+      "humidity": 60.0,
+      "ph": 7.0,
+      "rainfall": 100.0,
+      "soil_moisture": 50.0,
+      "soil_type": 1,
+      "sunlight_exposure": 8.0,
+      "wind_speed": 10.0,
+      "co2_concentration": 400.0,
+      "organic_matter": 2.0,
+      "irrigation_frequency": 1,
+      "crop_density": 10.0,
+      "pest_pressure": 20.0,
+      "fertilizer_usage": 100.0,
+      "growth_stage": 1,
+      "urban_area_proximity": 10.0,
+      "water_source_type": 1,
+      "frost_risk": 10.0,
+      "water_usage_efficiency": 80.0
+    },
+    "prediction": "jute",
+    "confidence": 0.2,
+    "top_crops": [
+      [
+        "papaya",
+        0.2
+      ],
+      [
+        "pomegranate",
+        0.2
+      ],
+      [
+        "mango",
+        0.2
+      ]
+    ],
+    "all_probabilities": {
+      "apple": 0.0,
+      "banana": 0.0,
+      "blackgram": 0.0,
+      "chickpea": 0.0,
+      "coconut": 0.0,
+      "coffee": 0.0,
+      "cotton": 0.0,
+      "grapes": 0.0,
+      "jute": 0.2,
+      "kidneybeans": 0.0,
+      "lentil": 0.0,
+      "maize": 0.0,
+      "mango": 0.2,
+      "mothbeans": 0.0,
+      "mungbean": 0.2,
+      "muskmelon": 0.0,
+      "orange": 0.0,
+      "papaya": 0.2,
+      "pigeonpeas": 0.0,
+      "pomegranate": 0.2,
+      "rice": 0.0,
+      "watermelon": 0.0
+    }
+  },
+  {
+    "timestamp": "2026-03-17T10:32:07.398198",
+    "input_data": {
+      "N": 50.0,
+      "P": 50.0,
+      "K": 50.0,
+      "temperature": 25.0,
+      "humidity": 60.0,
+      "ph": 7.0,
+      "rainfall": 100.0,
+      "soil_moisture": 50.0,
+      "soil_type": 1,
+      "sunlight_exposure": 8.0,
+      "wind_speed": 10.0,
+      "co2_concentration": 400.0,
+      "organic_matter": 2.0,
+      "irrigation_frequency": 1,
+      "crop_density": 10.0,
+      "pest_pressure": 20.0,
+      "fertilizer_usage": 100.0,
+      "growth_stage": 1,
+      "urban_area_proximity": 10.0,
+      "water_source_type": 1,
+      "frost_risk": 10.0,
+      "water_usage_efficiency": 80.0
+    },
+    "prediction": "jute",
+    "confidence": 0.2,
+    "top_crops": [
+      [
+        "papaya",
+        0.2
+      ],
+      [
+        "pomegranate",
+        0.2
+      ],
+      [
+        "mango",
+        0.2
+      ]
+    ],
+    "all_probabilities": {
+      "apple": 0.0,
+      "banana": 0.0,
+      "blackgram": 0.0,
+      "chickpea": 0.0,
+      "coconut": 0.0,
+      "coffee": 0.0,
+      "cotton": 0.0,
+      "grapes": 0.0,
+      "jute": 0.2,
+      "kidneybeans": 0.0,
+      "lentil": 0.0,
+      "maize": 0.0,
+      "mango": 0.2,
+      "mothbeans": 0.0,
+      "mungbean": 0.2,
+      "muskmelon": 0.0,
+      "orange": 0.0,
+      "papaya": 0.2,
+      "pigeonpeas": 0.0,
+      "pomegranate": 0.2,
+      "rice": 0.0,
+      "watermelon": 0.0
+    }
+  },
+  {
+    "timestamp": "2026-03-17T10:41:03.006928",
+    "input_data": {
+      "N": 50.0,
+      "P": 50.0,
+      "K": 50.0,
+      "temperature": 25.0,
+      "humidity": 60.0,
+      "ph": 7.0,
+      "rainfall": 100.0,
+      "soil_moisture": 50.0,
+      "soil_type": 1,
+      "sunlight_exposure": 8.0,
+      "wind_speed": 10.0,
+      "co2_concentration": 400.0,
+      "organic_matter": 2.0,
+      "irrigation_frequency": 1,
+      "crop_density": 10.0,
+      "pest_pressure": 20.0,
+      "fertilizer_usage": 100.0,
+      "growth_stage": 1,
+      "urban_area_proximity": 10.0,
+      "water_source_type": 1,
+      "frost_risk": 10.0,
+      "water_usage_efficiency": 80.0
+    },
+    "prediction": "jute",
+    "confidence": 0.2,
+    "top_crops": [
+      [
+        "papaya",
+        0.2
+      ],
+      [
+        "pomegranate",
+        0.2
+      ],
+      [
+        "mango",
+        0.2
+      ]
+    ],
+    "all_probabilities": {
+      "apple": 0.0,
+      "banana": 0.0,
+      "blackgram": 0.0,
+      "chickpea": 0.0,
+      "coconut": 0.0,
+      "coffee": 0.0,
+      "cotton": 0.0,
+      "grapes": 0.0,
+      "jute": 0.2,
+      "kidneybeans": 0.0,
+      "lentil": 0.0,
+      "maize": 0.0,
+      "mango": 0.2,
+      "mothbeans": 0.0,
+      "mungbean": 0.2,
+      "muskmelon": 0.0,
+      "orange": 0.0,
+      "papaya": 0.2,
+      "pigeonpeas": 0.0,
+      "pomegranate": 0.2,
+      "rice": 0.0,
+      "watermelon": 0.0
+    }
+  },
+  {
+    "timestamp": "2026-03-17T10:44:03.207514",
+    "input_data": {
+      "N": 50.0,
+      "P": 50.0,
+      "K": 50.0,
+      "temperature": 25.0,
+      "humidity": 60.0,
+      "ph": 7.0,
+      "rainfall": 100.0,
+      "soil_moisture": 50.0,
+      "soil_type": 1,
+      "sunlight_exposure": 8.0,
+      "wind_speed": 10.0,
+      "co2_concentration": 400.0,
+      "organic_matter": 2.0,
+      "irrigation_frequency": 1,
+      "crop_density": 10.0,
+      "pest_pressure": 20.0,
+      "fertilizer_usage": 100.0,
+      "growth_stage": 1,
+      "urban_area_proximity": 10.0,
+      "water_source_type": 1,
+      "frost_risk": 10.0,
+      "water_usage_efficiency": 80.0
+    },
+    "prediction": "jute",
+    "confidence": 0.2,
+    "top_crops": [
+      [
+        "papaya",
+        0.2
+      ],
+      [
+        "pomegranate",
+        0.2
+      ],
+      [
+        "mango",
+        0.2
+      ]
+    ],
+    "all_probabilities": {
+      "apple": 0.0,
+      "banana": 0.0,
+      "blackgram": 0.0,
+      "chickpea": 0.0,
+      "coconut": 0.0,
+      "coffee": 0.0,
+      "cotton": 0.0,
+      "grapes": 0.0,
+      "jute": 0.2,
+      "kidneybeans": 0.0,
+      "lentil": 0.0,
+      "maize": 0.0,
+      "mango": 0.2,
+      "mothbeans": 0.0,
+      "mungbean": 0.2,
+      "muskmelon": 0.0,
+      "orange": 0.0,
+      "papaya": 0.2,
+      "pigeonpeas": 0.0,
+      "pomegranate": 0.2,
+      "rice": 0.0,
+      "watermelon": 0.0
+    }
+  },
+  {
+    "timestamp": "2026-03-17T10:46:03.879265",
+    "input_data": {
+      "N": 50.0,
+      "P": 50.0,
+      "K": 50.0,
+      "temperature": 25.0,
+      "humidity": 60.0,
+      "ph": 7.0,
+      "rainfall": 100.0,
+      "soil_moisture": 50.0,
+      "soil_type": 1,
+      "sunlight_exposure": 8.0,
+      "wind_speed": 10.0,
+      "co2_concentration": 400.0,
+      "organic_matter": 2.0,
+      "irrigation_frequency": 1,
+      "crop_density": 10.0,
+      "pest_pressure": 20.0,
+      "fertilizer_usage": 100.0,
+      "growth_stage": 1,
+      "urban_area_proximity": 10.0,
+      "water_source_type": 1,
+      "frost_risk": 10.0,
+      "water_usage_efficiency": 80.0
+    },
+    "prediction": "jute",
+    "confidence": 0.2,
+    "top_crops": [
+      [
+        "papaya",
+        0.2
+      ],
+      [
+        "pomegranate",
+        0.2
+      ],
+      [
+        "mango",
+        0.2
+      ]
+    ],
+    "all_probabilities": {
+      "apple": 0.0,
+      "banana": 0.0,
+      "blackgram": 0.0,
+      "chickpea": 0.0,
+      "coconut": 0.0,
+      "coffee": 0.0,
+      "cotton": 0.0,
+      "grapes": 0.0,
+      "jute": 0.2,
+      "kidneybeans": 0.0,
+      "lentil": 0.0,
+      "maize": 0.0,
+      "mango": 0.2,
+      "mothbeans": 0.0,
+      "mungbean": 0.2,
+      "muskmelon": 0.0,
+      "orange": 0.0,
+      "papaya": 0.2,
+      "pigeonpeas": 0.0,
+      "pomegranate": 0.2,
+      "rice": 0.0,
+      "watermelon": 0.0
+    }
+  },
+  {
+    "timestamp": "2026-03-17T10:47:17.046567",
+    "input_data": {
+      "N": 50.0,
+      "P": 50.0,
+      "K": 50.0,
+      "temperature": 25.0,
+      "humidity": 60.0,
+      "ph": 7.0,
+      "rainfall": 100.0,
+      "soil_moisture": 50.0,
+      "soil_type": 1,
+      "sunlight_exposure": 8.0,
+      "wind_speed": 10.0,
+      "co2_concentration": 400.0,
+      "organic_matter": 2.0,
+      "irrigation_frequency": 1,
+      "crop_density": 10.0,
+      "pest_pressure": 20.0,
+      "fertilizer_usage": 100.0,
+      "growth_stage": 1,
+      "urban_area_proximity": 10.0,
+      "water_source_type": 1,
+      "frost_risk": 10.0,
+      "water_usage_efficiency": 80.0
+    },
+    "prediction": "jute",
+    "confidence": 0.2,
+    "top_crops": [
+      [
+        "papaya",
+        0.2
+      ],
+      [
+        "pomegranate",
+        0.2
+      ],
+      [
+        "mango",
+        0.2
+      ]
+    ],
+    "all_probabilities": {
+      "apple": 0.0,
+      "banana": 0.0,
+      "blackgram": 0.0,
+      "chickpea": 0.0,
+      "coconut": 0.0,
+      "coffee": 0.0,
+      "cotton": 0.0,
+      "grapes": 0.0,
+      "jute": 0.2,
+      "kidneybeans": 0.0,
+      "lentil": 0.0,
+      "maize": 0.0,
+      "mango": 0.2,
+      "mothbeans": 0.0,
+      "mungbean": 0.2,
+      "muskmelon": 0.0,
+      "orange": 0.0,
+      "papaya": 0.2,
+      "pigeonpeas": 0.0,
+      "pomegranate": 0.2,
+      "rice": 0.0,
+      "watermelon": 0.0
+    }
+  },
+  {
+    "timestamp": "2026-03-17T10:50:02.539242",
+    "input_data": {
+      "N": 50.0,
+      "P": 50.0,
+      "K": 50.0,
+      "temperature": 25.0,
+      "humidity": 60.0,
+      "ph": 7.0,
+      "rainfall": 100.0,
+      "soil_moisture": 50.0,
+      "soil_type": 1,
+      "sunlight_exposure": 8.0,
+      "wind_speed": 10.0,
+      "co2_concentration": 400.0,
+      "organic_matter": 2.0,
+      "irrigation_frequency": 1,
+      "crop_density": 10.0,
+      "pest_pressure": 20.0,
+      "fertilizer_usage": 100.0,
+      "growth_stage": 1,
+      "urban_area_proximity": 10.0,
+      "water_source_type": 1,
+      "frost_risk": 10.0,
+      "water_usage_efficiency": 80.0
+    },
+    "prediction": "jute",
+    "confidence": 0.2,
+    "top_crops": [
+      [
+        "papaya",
+        0.2
+      ],
+      [
+        "pomegranate",
+        0.2
+      ],
+      [
+        "mango",
+        0.2
+      ]
+    ],
+    "all_probabilities": {
+      "apple": 0.0,
+      "banana": 0.0,
+      "blackgram": 0.0,
+      "chickpea": 0.0,
+      "coconut": 0.0,
+      "coffee": 0.0,
+      "cotton": 0.0,
+      "grapes": 0.0,
+      "jute": 0.2,
+      "kidneybeans": 0.0,
+      "lentil": 0.0,
+      "maize": 0.0,
+      "mango": 0.2,
+      "mothbeans": 0.0,
+      "mungbean": 0.2,
+      "muskmelon": 0.0,
+      "orange": 0.0,
+      "papaya": 0.2,
+      "pigeonpeas": 0.0,
+      "pomegranate": 0.2,
+      "rice": 0.0,
+      "watermelon": 0.0
+    }
+  },
+  {
+    "timestamp": "2026-03-17T10:50:54.398540",
+    "input_data": {
+      "N": 50.0,
+      "P": 50.0,
+      "K": 50.0,
+      "temperature": 29.9,
+      "humidity": 48,
+      "ph": 7.0,
+      "rainfall": 0.0,
+      "soil_moisture": 50,
+      "soil_type": 1,
+      "sunlight_exposure": 8.0,
+      "wind_speed": 10.0,
+      "co2_concentration": 400.0,
+      "organic_matter": 2.0,
+      "irrigation_frequency": 1,
+      "crop_density": 10.0,
+      "pest_pressure": 20.0,
+      "fertilizer_usage": 100.0,
+      "growth_stage": 1,
+      "urban_area_proximity": 10.0,
+      "water_source_type": 1,
+      "frost_risk": 10.0,
+      "water_usage_efficiency": 80.0
+    },
+    "prediction": "jute",
+    "confidence": 0.2,
+    "top_crops": [
+      [
+        "papaya",
+        0.2
+      ],
+      [
+        "pomegranate",
+        0.2
+      ],
+      [
+        "mango",
+        0.2
+      ]
+    ],
+    "all_probabilities": {
+      "apple": 0.0,
+      "banana": 0.0,
+      "blackgram": 0.0,
+      "chickpea": 0.0,
+      "coconut": 0.0,
+      "coffee": 0.0,
+      "cotton": 0.0,
+      "grapes": 0.0,
+      "jute": 0.2,
+      "kidneybeans": 0.0,
+      "lentil": 0.0,
+      "maize": 0.0,
+      "mango": 0.2,
+      "mothbeans": 0.0,
+      "mungbean": 0.2,
+      "muskmelon": 0.0,
+      "orange": 0.0,
+      "papaya": 0.2,
+      "pigeonpeas": 0.0,
+      "pomegranate": 0.2,
+      "rice": 0.0,
+      "watermelon": 0.0
+    }
+  },
+  {
+    "timestamp": "2026-03-17T10:50:55.771770",
+    "input_data": {
+      "N": 50.0,
+      "P": 50.0,
+      "K": 50.0,
+      "temperature": 25.0,
+      "humidity": 60.0,
+      "ph": 7.0,
+      "rainfall": 100.0,
+      "soil_moisture": 50.0,
+      "soil_type": 1,
+      "sunlight_exposure": 8.0,
+      "wind_speed": 10.0,
+      "co2_concentration": 400.0,
+      "organic_matter": 2.0,
+      "irrigation_frequency": 1,
+      "crop_density": 10.0,
+      "pest_pressure": 20.0,
+      "fertilizer_usage": 100.0,
+      "growth_stage": 1,
+      "urban_area_proximity": 10.0,
+      "water_source_type": 1,
+      "frost_risk": 10.0,
+      "water_usage_efficiency": 80.0
+    },
+    "prediction": "jute",
+    "confidence": 0.2,
+    "top_crops": [
+      [
+        "papaya",
+        0.2
+      ],
+      [
+        "pomegranate",
+        0.2
+      ],
+      [
+        "mango",
+        0.2
+      ]
+    ],
+    "all_probabilities": {
+      "apple": 0.0,
+      "banana": 0.0,
+      "blackgram": 0.0,
+      "chickpea": 0.0,
+      "coconut": 0.0,
+      "coffee": 0.0,
+      "cotton": 0.0,
+      "grapes": 0.0,
+      "jute": 0.2,
+      "kidneybeans": 0.0,
+      "lentil": 0.0,
+      "maize": 0.0,
+      "mango": 0.2,
+      "mothbeans": 0.0,
+      "mungbean": 0.2,
+      "muskmelon": 0.0,
+      "orange": 0.0,
+      "papaya": 0.2,
+      "pigeonpeas": 0.0,
+      "pomegranate": 0.2,
+      "rice": 0.0,
+      "watermelon": 0.0
+    }
+  },
+  {
+    "timestamp": "2026-03-17T11:44:57.579805",
+    "input_data": {
+      "N": 50.0,
+      "P": 50.0,
+      "K": 50.0,
+      "temperature": 25.0,
+      "humidity": 60.0,
+      "ph": 7.0,
+      "rainfall": 100.0,
+      "soil_moisture": 50.0,
+      "soil_type": 1,
+      "sunlight_exposure": 8.0,
+      "wind_speed": 10.0,
+      "co2_concentration": 400.0,
+      "organic_matter": 2.0,
+      "irrigation_frequency": 1,
+      "crop_density": 10.0,
+      "pest_pressure": 20.0,
+      "fertilizer_usage": 100.0,
+      "growth_stage": 1,
+      "urban_area_proximity": 10.0,
+      "water_source_type": 1,
+      "frost_risk": 10.0,
+      "water_usage_efficiency": 80.0
+    },
+    "prediction": "jute",
+    "confidence": 0.2,
+    "top_crops": [
+      [
+        "papaya",
+        0.2
+      ],
+      [
+        "pomegranate",
+        0.2
+      ],
+      [
+        "mango",
+        0.2
+      ]
+    ],
+    "all_probabilities": {
+      "apple": 0.0,
+      "banana": 0.0,
+      "blackgram": 0.0,
+      "chickpea": 0.0,
+      "coconut": 0.0,
+      "coffee": 0.0,
+      "cotton": 0.0,
+      "grapes": 0.0,
+      "jute": 0.2,
+      "kidneybeans": 0.0,
+      "lentil": 0.0,
+      "maize": 0.0,
+      "mango": 0.2,
+      "mothbeans": 0.0,
+      "mungbean": 0.2,
+      "muskmelon": 0.0,
+      "orange": 0.0,
+      "papaya": 0.2,
+      "pigeonpeas": 0.0,
+      "pomegranate": 0.2,
+      "rice": 0.0,
+      "watermelon": 0.0
+    }
+  }
+]
